@@ -1,0 +1,2326 @@
+{
+  "areas": [
+    {
+      "nombre": {
+        "es": "Cocina",
+        "en": "Kitchen"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 250,
+          "precio_max": 300,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Gabinetes prefabricados y semi-custom económicos",
+              "Encimeras de cuarzo/laminado estándar",
+              "Piso cerámico o vinilo de lujo (LVP)",
+              "Pintura de paredes y techo",
+              "Instalación de fregadero y grifería en la misma ubicación",
+              "Electricidad básica (enchufes estándar)",
+              "Demolición y limpieza final"
+            ],
+            "en": [
+              "Economical prefabricated and semi‑custom cabinets",
+              "Standard quartz/laminate countertops",
+              "Ceramic tile or luxury vinyl (LVP) flooring",
+              "Wall and ceiling painting",
+              "Sink and faucet installation in same location",
+              "Basic electrical (standard outlets)",
+              "Demolition and final clean up"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 280,
+          "precio_max": 330,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Gabinetes semi‑custom de mayor calidad",
+              "Encimeras de cuarzo/piedra premium",
+              "Pisos laminados de alto rendimiento o porcelanato",
+              "Backsplash en azulejo cerámico",
+              "Reubicación de fregadero y electricidad",
+              "Iluminación adicional y decorativa",
+              "Appliances (Opcional)"
+            ],
+            "en": [
+              "Everything in basic",
+              "Higher‑quality semi‑custom cabinets",
+              "Premium quartz/stone countertops",
+              "High performance laminate or porcelain flooring",
+              "Ceramic tile backsplash",
+              "Relocation of sink and electrical as needed",
+              "Additional and decorative lighting",
+              "Appliances (Opcional)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 320,
+          "precio_max": 350,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Gabinetes personalizados de diseñador o madera maciza",
+              "Encimeras de mármol, cuarzo o piedra natural",
+              "Electrodomésticos de alta gama y funciones inteligentes",
+              "Iluminación inteligente y focos empotrados",
+              "Pisos de madera, porcelanato exclusivo o piedra natural",
+              "Diseño a medida con acabados de lujo",
+              "Appliances (Opcional)"
+            ],
+            "en": [
+              "Everything in standard",
+              "Designer or solid‑wood custom cabinets",
+              "Marble, quartz or natural stone countertops",
+              "High‑end appliances with smart functions",
+              "Smart lighting and recessed fixtures",
+              "Wood flooring, exclusive porcelain or natural stone",
+              "Custom design with luxurious finishes",
+              "Appliances (Opcional)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Baño Master",
+        "en": "Master Bathroom"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 150,
+          "precio_max": 180,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Demolición completa",
+              "Acabados estándar en pisos y paredes",
+              "Lavamanos estándar con tope de cuarzo",
+              "Inodoro estándar",
+              "Ducha sencilla con vidrio básico",
+              "Electricidad y plomería en la misma ubicación",
+              "Pintura y iluminación estándar"
+            ],
+            "en": [
+              "Complete demolition",
+              "Standard finishes on floors and walls",
+              "Standard sink with quartz countertop",
+              "Standard toilet",
+              "Simple shower with basic glass",
+              "Electrical and plumbing in the same location",
+              "Standard paint and lighting"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 200,
+          "precio_max": 250,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Acabados premium (porcelanato o cerámica de mayor calidad)",
+              "Lavamanos de mayor tamaño con tope de cuarzo/granito",
+              "Grifería de mayor calidad (Delta, Moen, Kohler)",
+              "Ducha con panel de vidrio templado",
+              "Iluminación decorativa",
+              "Relocalización de plomería y electricidad",
+              "Reubicación de inodoro o ducha si es necesario",
+              "Espejo con luz integrada"
+            ],
+            "en": [
+              "Everything in basic",
+              "Premium finishes (porcelain or higher‑quality ceramic)",
+              "Larger sink with quartz/granite countertop",
+              "Higher‑quality faucets (Delta, Moen, Kohler)",
+              "Shower with tempered glass panel",
+              "Decorative lighting",
+              "Relocation of plumbing and electrical as needed",
+              "Relocate toilet or shower if necessary",
+              "Mirror with integrated light"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 250,
+          "precio_max": 300,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Acabados de lujo (mármol, mosaicos, piedra natural)",
+              "Gabinetes personalizados o tocador en madera maciza",
+              "Ducha tipo spa o bañera independiente de lujo",
+              "Grifería y accesorios de diseño exclusivo",
+              "Pisos radiantes o calefacción integrada",
+              "Diseño personalizado con detalles exclusivos"
+            ],
+            "en": [
+              "Everything in standard",
+              "Luxury finishes (marble, mosaics, natural stone)",
+              "Custom cabinetry or solid wood vanity",
+              "Spa‑style shower or freestanding luxury tub",
+              "Designer faucets and exclusive accessories",
+              "Radiant flooring or integrated heating",
+              "Custom design with exclusive details"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Baño Guest",
+        "en": "Guest Bathroom"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 220,
+          "precio_max": 260,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Demolición sencilla",
+              "Acabados estándar en piso y paredes",
+              "Lavamanos estándar con tope de cuarzo",
+              "Inodoro estándar",
+              "Ducha sencilla con grifería básica",
+              "Electricidad y plomería en la misma ubicación",
+              "Pintura estándar"
+            ],
+            "en": [
+              "Simple demolition",
+              "Standard finishes on floors and walls",
+              "Standard sink with quartz countertop",
+              "Standard toilet",
+              "Simple shower with basic faucet",
+              "Electrical and plumbing in the same location",
+              "Standard paint"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 260,
+          "precio_max": 310,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Acabados premium en piso y paredes (porcelanato o cerámica mejorada)",
+              "Lavamanos de diseño moderno con tope de cuarzo/granito premium",
+              "Grifería de mayor calidad (Delta, Moen, Kohler)",
+              "Espejo con luz o iluminación decorativa",
+              "Ducha con puerta de vidrio templado"
+            ],
+            "en": [
+              "Everything in basic",
+              "Premium finishes on floor and walls (porcelain or improved ceramic)",
+              "Modern design sink with premium quartz/granite countertop",
+              "Higher‑quality faucets (Delta, Moen, Kohler)",
+              "Mirror with light or decorative lighting",
+              "Shower with tempered glass door"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 300,
+          "precio_max": 350,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Acabados de lujo (mármol, mosaicos, piedra natural)",
+              "Gabinetes a medida o tocador en madera maciza",
+              "Bañera con jets o tina independiente de lujo",
+              "Grifería y accesorios exclusivos",
+              "Iluminación de diseño y calefacción en el piso"
+            ],
+            "en": [
+              "Everything in standard",
+              "Luxury finishes (marble, mosaics, natural stone)",
+              "Custom cabinets or solid wood vanity",
+              "Jet tub or freestanding luxury tub",
+              "Exclusive faucets and accessories",
+              "Designer lighting and heated floor"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Pintura",
+        "en": "Painting"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 4,
+          "precio_max": 5,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Pintura de paredes interiores con pintura estándar",
+              "Preparación básica de superficie (lijado ligero y limpieza)",
+              "Una capa de imprimante si es necesario",
+              "Trabajo en interiores",
+              "Hasta 1-2 colores"
+            ],
+            "en": [
+              "Painting of interior walls with standard paint",
+              "Basic surface preparation (light sanding and cleaning)",
+              "One coat of primer if necessary",
+              "Interior work",
+              "Up to 1–2 colours"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 5,
+          "precio_max": 7,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Pintura premium (mayor cobertura y durabilidad)",
+              "Preparación de superficie más completa",
+              "Reparaciones menores de imperfecciones",
+              "Hasta 2-3 colores",
+              "Pintura de techos y molduras"
+            ],
+            "en": [
+              "Everything in basic",
+              "Premium paint (greater coverage and durability)",
+              "More thorough surface preparation",
+              "Minor repairs of imperfections",
+              "Up to 2–3 colours",
+              "Painting of ceilings and trims"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 7,
+          "precio_max": 9,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Pintura de alta gama (Benjamin Moore, Sherwin Williams high-end)",
+              "Varios colores y acabados (mate, satinado, semibrillante)",
+              "Texturas decorativas o técnicas especiales",
+              "Paredes de acento y detalles arquitectónicos",
+              "Preparación exhaustiva y reparaciones mayores"
+            ],
+            "en": [
+              "Everything in standard",
+              "High‑end paint (Benjamin Moore, Sherwin Williams high‑end)",
+              "Multiple colours and finishes (matte, satin, semi‑gloss)",
+              "Decorative textures or special techniques",
+              "Accent walls and architectural details",
+              "Thorough preparation and major repairs"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Drywall",
+        "en": "Drywall"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 2.5,
+          "precio_max": 3.5,
+          "unidad": "ft²",
+          "unidades": [
+            {
+              "nombre": "ft²",
+              "precio_min": 2.5,
+              "precio_max": 3.5
+            },
+            {
+              "nombre": "Sheet",
+              "precio_min": 80,
+              "precio_max": 112
+            }
+          ],
+          "incluye": {
+            "es": [
+              "Instalación de paneles de drywall estándar 1/2\"",
+              "Tornillería básica y cinta",
+              "Uniones con compuesto estándar (Level 3)",
+              "Acabado simple listo para pintura",
+              "Instalación rápida y económica"
+            ],
+            "en": [
+              "Installation of 1/2\" standard drywall panels",
+              "Basic screws and tape",
+              "Joints finished with standard compound (Level 3)",
+              "Simple finish ready for painting",
+              "Quick and economical installation"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 3.5,
+          "precio_max": 4,
+          "unidad": "ft²",
+          "unidades": [
+            {
+              "nombre": "ft²",
+              "precio_min": 3.5,
+              "precio_max": 4
+            },
+            {
+              "nombre": "Sheet",
+              "precio_min": 112,
+              "precio_max": 128
+            }
+          ],
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Acabado Level 4 (lijado y dos capas de compuesto)",
+              "Paneles de drywall resistentes a la humedad en áreas húmedas",
+              "Esquinas con bead metálico",
+              "Listo para pintura de buena calidad"
+            ],
+            "en": [
+              "Everything in basic",
+              "Level 4 finish (sanding and two coats of compound)",
+              "Moisture‑resistant drywall panels in wet areas",
+              "Corners with metal bead",
+              "Ready for good‑quality paint"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 5,
+          "precio_max": 7,
+          "unidad": "ft²",
+          "unidades": [
+            {
+              "nombre": "ft²",
+              "precio_min": 5,
+              "precio_max": 7
+            },
+            {
+              "nombre": "Sheet",
+              "precio_min": 150,
+              "precio_max": 225
+            }
+          ],
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Acabado Level 5 (tres capas de compuesto y lijado fino)",
+              "Aplicación de texturas decorativas o superficies lisas perfectas",
+              "Paneles especiales (acústicos, resistentes al fuego, etc.)",
+              "Preparación para pintura de alta gama",
+              "Trabajo con detalles perfectos y máxima durabilidad"
+            ],
+            "en": [
+              "Everything in standard",
+              "Level 5 finish (three coats of compound and fine sanding)",
+              "Application of decorative textures or perfectly smooth surfaces",
+              "Special panels (acoustic, fire‑resistant, etc.)",
+              "Preparation for high‑end paint",
+              "Work with perfect details and maximum durability"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Puertas Interiores (Instaladas)",
+        "en": "INTERIOR DOORS (Installed)"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Puerta Hueca",
+            "en": "Hollow Core"
+          },
+          "precio_min": 450,
+          "precio_max": 650,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye puerta, herrajes (grado constructor) e instalación."
+            ],
+            "en": [
+              "Includes door, hardware (builder grade), and installation."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Puerta Sólida",
+            "en": "Solid Core"
+          },
+          "precio_min": 650,
+          "precio_max": 950,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye puerta, herrajes (grado constructor) e instalación."
+            ],
+            "en": [
+              "Includes door, hardware (builder grade), and installation."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Closet Bi-Fold",
+            "en": "Closet Bi-Fold"
+          },
+          "precio_min": 350,
+          "precio_max": 550,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye puerta, herrajes (grado constructor) e instalación."
+            ],
+            "en": [
+              "Includes door, hardware (builder grade), and installation."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Closet Corredizo",
+            "en": "Closet Sliding"
+          },
+          "precio_min": 450,
+          "precio_max": 750,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye puerta, herrajes (grado constructor) e instalación."
+            ],
+            "en": [
+              "Includes door, hardware (builder grade), and installation."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Puerta Tipo Barn",
+            "en": "Barn Door"
+          },
+          "precio_min": 850,
+          "precio_max": 1400,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye puerta, herrajes (grado constructor) e instalación."
+            ],
+            "en": [
+              "Includes door, hardware (builder grade), and installation."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Pisos",
+        "en": "Flooring"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 10,
+          "precio_max": 12,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Demolición simple de piso existente (vinilo/cerámica básica)",
+              "Instalación de cerámica estándar o vinilo de lujo (LVP)",
+              "Pegamento o mortero básico",
+              "Limpieza final",
+              "Acabado económico y funcional"
+            ],
+            "en": [
+              "Simple demolition of existing floor (basic vinyl/ceramic)",
+              "Installation of standard ceramic or luxury vinyl (LVP)",
+              "Basic adhesive or mortar",
+              "Final cleaning",
+              "Economical and functional finish"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 13,
+          "precio_max": 16,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Instalación de porcelanato o cerámica premium",
+              "Cortes diagonales y patrones sencillos",
+              "Nivelación ligera de la superficie",
+              "Pegamento de mayor calidad (mapei)",
+              "Busca un acabado más estético y durable con materiales de buena calidad"
+            ],
+            "en": [
+              "Everything in basic",
+              "Installation of porcelain or premium ceramic",
+              "Diagonal cuts and simple patterns",
+              "Light surface leveling",
+              "Higher‑quality adhesive (e.g., Mapei)",
+              "A more aesthetic and durable finish with good quality materials"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 17,
+          "precio_max": 22,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Instalación de porcelanato de gran formato, mármol o piedra natural",
+              "Pegamentos y morteros premium de alto rendimiento",
+              "Instalación en patrones especiales (espiga, mosaicos, diseños personalizados)",
+              "Piso radiante o instalación de sistemas de calefacción",
+              "Buscan un piso lujoso, personalizado y con acabado de alto nivel"
+            ],
+            "en": [
+              "Everything in standard",
+              "Installation of large‑format porcelain, marble or natural stone",
+              "Premium high‑performance adhesives and mortars",
+              "Installation in special patterns (herringbone, mosaics, custom designs)",
+              "Radiant floor or heating systems installation",
+              "Looking for a luxurious, personalised floor with a high‑level finish"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Adiciones",
+        "en": "Additions"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 220,
+          "precio_max": 260,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Construcción en bloque o wood frame estándar",
+              "Piso cerámico básico o LVP",
+              "Drywall estándar",
+              "Techo shingle sencillo",
+              "Ventanas convencionales",
+              "Permisos básicos",
+              "Extensión económica y funcional"
+            ],
+            "en": [
+              "Standard block or wood frame construction",
+              "Basic ceramic or LVP flooring",
+              "Standard drywall",
+              "Simple shingle roof",
+              "Conventional windows",
+              "Basic permits",
+              "Economical and functional extension"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 260,
+          "precio_max": 310,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Pisos de porcelanato o laminado premium",
+              "Integración estética con la casa existente",
+              "Ventanas mejoradas (doble panel)",
+              "Techo shingle premium o metal básico",
+              "Mejor eficiencia energética",
+              "Buscan una adición de buena calidad con confort a un precio razonable"
+            ],
+            "en": [
+              "Everything in basic",
+              "Premium porcelain or laminate flooring",
+              "Aesthetic integration with existing house",
+              "Improved windows (double pane)",
+              "Premium shingle roof or basic metal roof",
+              "Better energy efficiency",
+              "Looking for a good quality addition with comfort at a reasonable price"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 300,
+          "precio_max": 350,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Pisos de mármol, madera de ingeniería o piedra natural",
+              "Ventanas y puertas de impacto (hurricane rated)",
+              "Techo metálico de gama alta o teja de barro",
+              "Diseño arquitectónico exclusivo",
+              "Acabados de lujo y detalles personalizados",
+              "Buscan una adición de lujo con diseño exclusivo y máximo confort"
+            ],
+            "en": [
+              "Everything in standard",
+              "Marble, engineered wood or natural stone floors",
+              "Impact‑rated windows and doors",
+              "High‑end metal roof or clay tile roof",
+              "Exclusive architectural design",
+              "Luxury finishes and personalised details",
+              "Looking for a luxury addition with exclusive design and maximum comfort"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Casa completa",
+        "en": "Whole House"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Básico",
+            "en": "Basic"
+          },
+          "precio_min": 220,
+          "precio_max": 260,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Construcción en bloque de concreto (CBS) o estructura de wood frame",
+              "Techo de shingle estándar",
+              "Piso de cerámica básica o LVP",
+              "Cocina y baños estándar",
+              "Ventanas y puertas convencionales",
+              "Permisos básicos",
+              "Busca una casa funcional y económica con acabados sencillos"
+            ],
+            "en": [
+              "Concrete block (CBS) or wood frame construction",
+              "Standard shingle roof",
+              "Basic ceramic or LVP floor",
+              "Standard kitchen and bathrooms",
+              "Conventional windows and doors",
+              "Basic permits",
+              "Looking for a functional and economical house with simple finishes"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estándar",
+            "en": "Standard"
+          },
+          "precio_min": 260,
+          "precio_max": 310,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del básico",
+              "Piso de porcelanato o laminado premium",
+              "Cocina y baños con acabados de mayor calidad",
+              "Ventanas mejoradas (doble panel)",
+              "Techo shingle premium o metal básico",
+              "Mejor eficiencia energética",
+              "Busca buena calidad y confort a un precio razonable"
+            ],
+            "en": [
+              "Everything in basic",
+              "Premium porcelain or laminate floor",
+              "Kitchen and bathrooms with higher‑quality finishes",
+              "Improved windows (double pane)",
+              "Premium shingle roof or basic metal roof",
+              "Better energy efficiency",
+              "Looking for good quality and comfort at a reasonable price"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Premium",
+            "en": "Premium"
+          },
+          "precio_min": 300,
+          "precio_max": 350,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Todo lo del estándar",
+              "Pisos de mármol, madera de ingeniería o piedra natural",
+              "Cocina y baños de lujo con diseño personalizado",
+              "Ventanas y puertas de impacto (hurricane rated)",
+              "Techo metálico de gama alta o teja de barro",
+              "Diseño arquitectónico exclusivo y acabados de lujo",
+              "Buscan una casa de lujo con diseño exclusivo y máximo confort"
+            ],
+            "en": [
+              "Everything in standard",
+              "Marble, engineered wood or natural stone floors",
+              "Luxury kitchen and bathrooms with custom design",
+              "Impact‑rated windows and doors",
+              "High‑end metal roof or clay tile roof",
+              "Exclusive architectural design and luxury finishes",
+              "Looking for a luxury house with exclusive design and maximum comfort"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Zócalos y Molduras",
+        "en": "Baseboard & Trim"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Moldura de Puerta",
+            "en": "Door Trim"
+          },
+          "precio_min": 6,
+          "precio_max": 10,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Materiales estándar y mano de obra",
+              "Instalación y ajuste"
+            ],
+            "en": [
+              "Standard materials and labor",
+              "Installation and adjustment"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Zócalo",
+            "en": "Baseboard"
+          },
+          "precio_min": 6,
+          "precio_max": 10,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Materiales estándar y mano de obra",
+              "Instalación y ajuste"
+            ],
+            "en": [
+              "Standard materials and labor",
+              "Installation and adjustment"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Roofing",
+        "en": "Roofing"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "General",
+            "en": "General"
+          },
+          "precio_min": 12,
+          "precio_max": 18,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Demolición",
+              "Instalación completa",
+              "Materiales premium (shingle architectural, metal, tile)"
+            ],
+            "en": [
+              "Demolition",
+              "Complete installation",
+              "Premium materials (architectural shingle, metal, tile)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Ventanas / Puertas de Impacto",
+        "en": "Impact Windows / Doors"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "General",
+            "en": "General"
+          },
+          "precio_min": 700,
+          "precio_max": 1200,
+          "unidad": "Appliances",
+          "incluye": {
+            "es": [
+              "Ventanas/puertas de impacto",
+              "Permisos",
+              "Sellado",
+              "Acabados"
+            ],
+            "en": [
+              "Impact windows/doors",
+              "Permits",
+              "Sealing",
+              "Finishes"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "BLOQUES / MAMPOSTERÍA (CMU)",
+        "en": "BLOCKS / MASONRY (CMU)"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Muro CMU 8” – Instalado",
+            "en": "8” CMU Wall – Installed"
+          },
+          "precio_min": 38,
+          "precio_max": 40,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "CMU estándar de 8”",
+              "Mortero y refuerzo estándar",
+              "Mano de obra e instalación"
+            ],
+            "en": [
+              "Standard 8” CMU",
+              "Mortar and standard reinforcement",
+              "Labor and installation"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "Footings",
+              "Lintels",
+              "Dowels / epoxy",
+              "Demolición",
+              "Stucco o pintura"
+            ],
+            "en": [
+              "Footings",
+              "Lintels",
+              "Dowels / epoxy",
+              "Demolition",
+              "Stucco or paint"
+            ]
+          },
+          "minimo": {
+            "medida": 80,
+            "cargo_minimo": 3200
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Framing (Estructuras de Madera o Metal)",
+        "en": "Framing (Wood or Metal Structures)"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "General",
+            "en": "General"
+          },
+          "precio_min": 60,
+          "precio_max": 85,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Materiales premium",
+              "Anclajes",
+              "Inspecciones",
+              "Refuerzo estructural"
+            ],
+            "en": [
+              "Premium materials",
+              "Anchors",
+              "Inspections",
+              "Structural reinforcement"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Demoliciones",
+        "en": "Demolitions"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "General",
+            "en": "General"
+          },
+          "precio_min": 4,
+          "precio_max": 6,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Demolición",
+              "Retiro de escombros",
+              "Dumping fees incluidos"
+            ],
+            "en": [
+              "Demolition",
+              "Debris removal",
+              "Dumping fees included"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Nivelación / Foundation Work",
+        "en": "Leveling / Foundation Work"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "General",
+            "en": "General"
+          },
+          "precio_min": 15,
+          "precio_max": 25,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Maquinaria",
+              "Inspección",
+              "Relleno"
+            ],
+            "en": [
+              "Machinery",
+              "Inspection",
+              "Fill work"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "HVAC Extendido",
+        "en": "Extended HVAC"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "General",
+            "en": "General"
+          },
+          "precio_min": 3500,
+          "precio_max": 6000,
+          "unidad": "Appliances",
+          "incluye": {
+            "es": [
+              "Ductos nuevos",
+              "Integración completa"
+            ],
+            "en": [
+              "New ducts",
+              "Complete integration"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Permisos – Tabla Resumen",
+        "en": "PERMITS – SUMMARY TABLE"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Remodelación de cocina",
+            "en": "Kitchen Remodel"
+          },
+          "precio_min": 900.0,
+          "precio_max": 1200.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Remodelación de baño",
+            "en": "Bathroom Remodel"
+          },
+          "precio_min": 650.0,
+          "precio_max": 950.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Remodelación interior",
+            "en": "Interior Remodel"
+          },
+          "precio_min": 450.0,
+          "precio_max": 750.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Trabajo estructural / CMU",
+            "en": "Structural / CMU Work"
+          },
+          "precio_min": 850.0,
+          "precio_max": 1300.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Estuco (área grande)",
+            "en": "Stucco (large area)"
+          },
+          "precio_min": 350.0,
+          "precio_max": 650.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Losa / Escaleras / Plataforma",
+            "en": "Slab / Stairs / Landing"
+          },
+          "precio_min": 350.0,
+          "precio_max": 650.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Entrada (concreto / adoquines)",
+            "en": "Driveway (Concrete / Pavers)"
+          },
+          "precio_min": 350.0,
+          "precio_max": 650.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Puertas exteriores / ventanas",
+            "en": "Exterior Doors / Windows"
+          },
+          "precio_min": 350.0,
+          "precio_max": 650.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Cerca (depende de la ciudad)",
+            "en": "Fence"
+          },
+          "precio_min": 250.0,
+          "precio_max": 450.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Depende de la ciudad",
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Depends on city",
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "HVAC",
+            "en": "HVAC"
+          },
+          "precio_min": 300.0,
+          "precio_max": 550.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Eléctrico",
+            "en": "Electrical"
+          },
+          "precio_min": 250.0,
+          "precio_max": 450.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Plomería",
+            "en": "Plumbing"
+          },
+          "precio_min": 250.0,
+          "precio_max": 450.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Solo demolición (depende)",
+            "en": "Demolition Only"
+          },
+          "precio_min": 250.0,
+          "precio_max": 450.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Depende de la ciudad",
+              "Incluye fees de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Depends on city",
+              "Includes city fees + SSP administrative overhead"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Permisos Mayores",
+        "en": "MAJOR PERMITS"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Adiciones",
+            "en": "Additions"
+          },
+          "precio_min": 1800.0,
+          "precio_max": 2800.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Gestión de permisos (major permit)"
+            ],
+            "en": [
+              "Major permit management"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Nueva construcción – casa unifamiliar",
+            "en": "New Construction – Single Family Home"
+          },
+          "precio_min": 4500.0,
+          "precio_max": 7500.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Gestión de permisos (impact fees y conexiones de utilidades NO incluidos)"
+            ],
+            "en": [
+              "Permit management (impact fees and utility connections are NOT included)"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "No incluye: impact fees, variaciones de zonificación, surveys."
+            ],
+            "en": [
+              "Do NOT include: impact fees, zoning variances, surveys."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Cercas (Gates y removals se cotizan por separado)",
+        "en": "FENCES (Gates and removals are priced separately)"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Cerca de Madera 6’",
+            "en": "Wood Fence 6’"
+          },
+          "precio_min": 28,
+          "precio_max": 35,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Instalación completa (materiales + mano de obra)"
+            ],
+            "en": [
+              "Complete installation (materials + labor)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Cerca de Madera 8’",
+            "en": "Wood Fence 8’"
+          },
+          "precio_min": 35,
+          "precio_max": 45,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Instalación completa (materiales + mano de obra)"
+            ],
+            "en": [
+              "Complete installation (materials + labor)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Cerca de Vinyl 6’",
+            "en": "Vinyl Fence 6’"
+          },
+          "precio_min": 38,
+          "precio_max": 50,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Instalación completa (materiales + mano de obra)"
+            ],
+            "en": [
+              "Complete installation (materials + labor)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Cerca de Malla 4’",
+            "en": "Chain Link 4’"
+          },
+          "precio_min": 18,
+          "precio_max": 25,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Instalación completa (materiales + mano de obra)"
+            ],
+            "en": [
+              "Complete installation (materials + labor)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Cerca de Malla 6’",
+            "en": "Chain Link 6’"
+          },
+          "precio_min": 22,
+          "precio_max": 30,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Instalación completa (materiales + mano de obra)"
+            ],
+            "en": [
+              "Complete installation (materials + labor)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Cerca de Aluminio 4’",
+            "en": "Aluminum Fence 4’"
+          },
+          "precio_min": 45,
+          "precio_max": 60,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Instalación completa (materiales + mano de obra)"
+            ],
+            "en": [
+              "Complete installation (materials + labor)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Cerca de Aluminio 6’",
+            "en": "Aluminum Fence 6’"
+          },
+          "precio_min": 55,
+          "precio_max": 75,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Instalación completa (materiales + mano de obra)"
+            ],
+            "en": [
+              "Complete installation (materials + labor)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Gate Peatonal (Single Walk)",
+            "en": "Single Walk Gate"
+          },
+          "precio_min": 500,
+          "precio_max": 750,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye gate (madera estándar, vinyl o aluminio), bisagras y latch estándar, instalación y ajuste."
+            ],
+            "en": [
+              "Includes gate (standard wood, vinyl or aluminum), standard hinges and latch, installation and adjustment."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Gate Doble (Double Drive)",
+            "en": "Double Drive Gate"
+          },
+          "precio_min": 1300,
+          "precio_max": 1900,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Incluye gate doble vehicular, bisagras estándar, instalación completa."
+            ],
+            "en": [
+              "Includes double vehicle gate, standard hinges, complete installation."
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Remoción y Disposición de Cerca",
+            "en": "Fence Removal & Disposal"
+          },
+          "precio_min": 8,
+          "precio_max": 10,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Incluye demolición de cercas existentes, retiro de postes, carga y disposición del material."
+            ],
+            "en": [
+              "Includes demolition of existing fences, post removal, haul away and disposal of material."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Estuco",
+        "en": "STUCCO"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Estuco nuevo – sistema de 3 capas",
+            "en": "Stucco New – 3 Coat System"
+          },
+          "precio_min": 12.0,
+          "precio_max": 16.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Materiales y mano de obra para estuco nuevo (sistema de 3 capas)",
+              "Preparación básica de superficie y limpieza"
+            ],
+            "en": [
+              "Materials and labor for new stucco (3-coat system)",
+              "Basic surface prep and cleanup"
+            ]
+          },
+          "minimo": {
+            "medida": 100,
+            "cargo_minimo": 1400
+          }
+        },
+        {
+          "tipo": {
+            "es": "Parche y igualar estuco",
+            "en": "Stucco Patch & Match"
+          },
+          "precio_min": 18.0,
+          "precio_max": 28.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Reparación localizada y combinación de textura/color lo más cercano posible",
+              "Incluye materiales y mano de obra"
+            ],
+            "en": [
+              "Localized repair and texture/color match as close as possible",
+              "Includes materials and labor"
+            ]
+          },
+          "minimo": {
+            "medida": 50,
+            "cargo_minimo": 1100
+          }
+        },
+        {
+          "tipo": {
+            "es": "Remoción de estuco",
+            "en": "Stucco Removal"
+          },
+          "precio_min": 6.0,
+          "precio_max": 10.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Remoción de estuco existente",
+              "Disposición/limpieza básica"
+            ],
+            "en": [
+              "Removal of existing stucco",
+              "Basic disposal/cleanup"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Puertas exteriores (instaladas)",
+        "en": "EXTERIOR DOORS (Installed)"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Puerta sencilla – No impacto",
+            "en": "Single Door – Non Impact"
+          },
+          "precio_min": 1800.0,
+          "precio_max": 2400.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Puerta exterior (no impacto) + instalación",
+              "Materiales y mano de obra"
+            ],
+            "en": [
+              "Exterior door (non-impact) + installation",
+              "Materials and labor"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Puerta sencilla – Impacto",
+            "en": "Single Door – Impact"
+          },
+          "precio_min": 3000.0,
+          "precio_max": 4200.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Puerta exterior de impacto + instalación",
+              "Materiales y mano de obra"
+            ],
+            "en": [
+              "Impact-rated exterior door + installation",
+              "Materials and labor"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Puerta francesa – No impacto",
+            "en": "French Door – Non Impact"
+          },
+          "precio_min": 2800.0,
+          "precio_max": 4000.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Puerta francesa exterior (no impacto) + instalación"
+            ],
+            "en": [
+              "Exterior French door (non-impact) + installation"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Puerta francesa – Impacto",
+            "en": "French Door – Impact"
+          },
+          "precio_min": 4500.0,
+          "precio_max": 6500.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Puerta francesa exterior de impacto + instalación"
+            ],
+            "en": [
+              "Impact-rated exterior French door + installation"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Puerta corrediza de vidrio",
+            "en": "Sliding Glass Door"
+          },
+          "precio_min": 3200.0,
+          "precio_max": 6800.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Puerta corrediza de vidrio + instalación"
+            ],
+            "en": [
+              "Sliding glass door + installation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Losa / Concreto",
+        "en": "SLAB / CONCRETE"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Losa exterior 4”",
+            "en": "Exterior Slab 4”"
+          },
+          "precio_min": 14.0,
+          "precio_max": 22.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Concreto, refuerzo estándar y acabado básico",
+              "Mano de obra e instalación"
+            ],
+            "en": [
+              "Concrete, standard reinforcement and basic finish",
+              "Labor and installation"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Losa interior 4”",
+            "en": "Interior Slab 4”"
+          },
+          "precio_min": 16.0,
+          "precio_max": 26.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Concreto, refuerzo estándar y acabado básico",
+              "Mano de obra e instalación"
+            ],
+            "en": [
+              "Concrete, standard reinforcement and basic finish",
+              "Labor and installation"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Zapatas",
+            "en": "Footings"
+          },
+          "precio_min": 65.0,
+          "precio_max": 110.0,
+          "unidad": "Pies lineales",
+          "incluye": {
+            "es": [
+              "Zapata/footing estándar",
+              "Incluye materiales y mano de obra"
+            ],
+            "en": [
+              "Standard footing",
+              "Includes materials and labor"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Descanso / Plataforma",
+            "en": "Landing"
+          },
+          "precio_min": 35.0,
+          "precio_max": 55.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Plataforma/landing de concreto",
+              "Incluye materiales y mano de obra"
+            ],
+            "en": [
+              "Concrete landing",
+              "Includes materials and labor"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Escaleras de concreto",
+            "en": "Concrete Stairs"
+          },
+          "precio_min": 2500.0,
+          "precio_max": 4000.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Escaleras de concreto completas (precio por unidad)"
+            ],
+            "en": [
+              "Concrete stairs complete (price per each)"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Base para A/C",
+            "en": "AC Pad"
+          },
+          "precio_min": 600.0,
+          "precio_max": 1200.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Base de concreto para unidad de A/C (precio por unidad)"
+            ],
+            "en": [
+              "Concrete pad for A/C unit (price per each)"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Asfalto",
+        "en": "ASPHALT"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Entrada nueva de asfalto",
+            "en": "New Asphalt Driveway"
+          },
+          "precio_min": 6.0,
+          "precio_max": 10.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Materiales y mano de obra"
+            ],
+            "en": [
+              "Materials and labor"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Recubrimiento de asfalto",
+            "en": "Asphalt Overlay"
+          },
+          "precio_min": 4.0,
+          "precio_max": 7.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Aplicación de overlay sobre asfalto existente"
+            ],
+            "en": [
+              "Overlay applied over existing asphalt"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Parche de asfalto",
+            "en": "Asphalt Patch"
+          },
+          "precio_min": 8.0,
+          "precio_max": 15.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Reparación localizada"
+            ],
+            "en": [
+              "Localized patch repair"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Fresado / Remoción",
+            "en": "Milling / Removal"
+          },
+          "precio_min": 2.0,
+          "precio_max": 4.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Fresado o remoción de asfalto existente"
+            ],
+            "en": [
+              "Milling or removal of existing asphalt"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Sellado (sealcoating)",
+            "en": "Sealcoating"
+          },
+          "precio_min": 0.9,
+          "precio_max": 1.5,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Sellado superficial"
+            ],
+            "en": [
+              "Surface sealcoating"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Entradas – Concreto y adoquines",
+        "en": "DRIVEWAYS – CONCRETE & PAVERS"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Entrada de concreto 4”",
+            "en": "Concrete Driveway 4”"
+          },
+          "precio_min": 14.0,
+          "precio_max": 22.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Instalación de concreto estándar 4”"
+            ],
+            "en": [
+              "Standard 4-inch concrete driveway installation"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Concreto decorativo / estampado",
+            "en": "Decorative / Stamped Concrete"
+          },
+          "precio_min": 22.0,
+          "precio_max": 35.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Concreto decorativo/estampado"
+            ],
+            "en": [
+              "Decorative/stamped concrete"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Remover y reemplazar concreto",
+            "en": "Concrete Remove & Replace"
+          },
+          "precio_min": 18.0,
+          "precio_max": 28.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Remoción del concreto existente y reemplazo"
+            ],
+            "en": [
+              "Remove existing concrete and replace"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Entrada de ladrillo / adoquín",
+            "en": "Brick / Paver Driveway"
+          },
+          "precio_min": 22.0,
+          "precio_max": 38.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Instalación de entrada con ladrillo/adoquines"
+            ],
+            "en": [
+              "Brick/paver driveway installation"
+            ]
+          }
+        },
+        {
+          "tipo": {
+            "es": "Adoquines permeables",
+            "en": "Permeable Pavers"
+          },
+          "precio_min": 28.0,
+          "precio_max": 45.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Instalación de adoquines permeables"
+            ],
+            "en": [
+              "Permeable paver installation"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Deck de piscina (travertino / adoquines)",
+        "en": "POOL DECKS (TRAVERTINE / PAVERS)"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Deck de piscina – adoquines de travertino (instalado)",
+            "en": "Pool Deck – Travertine Pavers (Installed)"
+          },
+          "precio_min": 22.0,
+          "precio_max": 38.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Adoquines de travertino (espesor estándar)",
+              "Preparación de base y cama de arena",
+              "Cortes, instalación, nivelación y limpieza"
+            ],
+            "en": [
+              "Travertine pavers (standard thickness)",
+              "Base preparation and sand setting bed",
+              "Cuts, installation, leveling, and cleanup"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "Remoción de deck existente",
+              "Modificaciones de drenaje",
+              "Sellado (se puede añadir por separado)"
+            ],
+            "en": [
+              "Removal of existing deck",
+              "Drainage modifications",
+              "Sealing (can be added separately)"
+            ]
+          },
+          "minimo": {
+            "medida": 300,
+            "cargo_minimo": 8400
+          }
+        },
+        {
+          "tipo": {
+            "es": "Deck de piscina – adoquines de ladrillo/concreto (instalado)",
+            "en": "Pool Deck – Brick / Concrete Pavers (Installed)"
+          },
+          "precio_min": 20.0,
+          "precio_max": 34.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Adoquines estándar de concreto o ladrillo",
+              "Preparación y compactación de base",
+              "Instalación y compactación final"
+            ],
+            "en": [
+              "Standard concrete or brick pavers",
+              "Base preparation and compaction",
+              "Installation and final compaction"
+            ]
+          },
+          "minimo": {
+            "medida": 300,
+            "cargo_minimo": 7800
+          }
+        }
+      ]
+    },
+    {
+      "nombre": {
+        "es": "Carports – Aluminio",
+        "en": "CARPORTS – ALUMINUM"
+      },
+      "categorias": [
+        {
+          "tipo": {
+            "es": "Carport de aluminio (adosado o independiente)",
+            "en": "Aluminum Carport (Attached or Freestanding)"
+          },
+          "precio_min": 28.0,
+          "precio_max": 42.0,
+          "unidad": "ft²",
+          "incluye": {
+            "es": [
+              "Estructura de aluminio (postes, vigas, paneles de techo)",
+              "Anclaje a losa o zapata",
+              "Acabado estándar blanco o bronce",
+              "Mano de obra e instalación"
+            ],
+            "en": [
+              "Aluminum structure (posts, beams, roof panels)",
+              "Anchoring to slab or footing",
+              "Standard white or bronze finish",
+              "Installation labor"
+            ]
+          },
+          "excluye": {
+            "es": [
+              "Eléctrico",
+              "Losa de concreto (si aplica)",
+              "Colores especiales o paneles aislados"
+            ],
+            "en": [
+              "Electrical",
+              "Concrete slab (if required)",
+              "Specialty colors or insulated panels"
+            ]
+          },
+          "minimo": {
+            "medida": 240
+          }
+        },
+        {
+          "tipo": {
+            "es": "Carport de aluminio – Tarifa de permiso",
+            "en": "Aluminum Carport – Permit Fee"
+          },
+          "precio_min": 450.0,
+          "precio_max": 750.0,
+          "unidad": "EA",
+          "incluye": {
+            "es": [
+              "Permiso requerido: Sí",
+              "Tipo de permiso: Building / Structural",
+              "Incluye fee de la ciudad + overhead administrativo SSP"
+            ],
+            "en": [
+              "Permit required: Yes",
+              "Permit type: Building / Structural",
+              "Includes city fee + SSP administrative overhead"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
