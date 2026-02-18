@@ -1863,22 +1863,65 @@
           }
         },
         {
-          "tipo": {
-            "es": "Puerta corrediza de vidrio",
-            "en": "Sliding Glass Door"
-          },
-          "precio_min": 3200.0,
-          "precio_max": 6800.0,
-          "unidad": "EA",
-          "incluye": {
-            "es": [
-              "Puerta corrediza de vidrio + instalación"
-            ],
-            "en": [
-              "Sliding glass door + installation"
-            ]
-          }
-        }
+  "tipo": { "es": "Puerta corrediza de vidrio – 72 x 80 in (2 paneles)", "en": "Sliding Glass Door – 72 x 80 in (2 panels)" },
+  "precio_min": 3500.0,
+  "precio_max": 4500.0,
+  "unidad": "EA",
+  "incluye": {
+    "es": ["Tipo común: 1 fijo + 1 slider", "Material aprox: $1,800 – $2,400"],
+    "en": ["Common type: 1 fixed + 1 slider", "Approx. material: $1,800 – $2,400"]
+  }
+},
+{
+  "tipo": { "es": "Puerta corrediza de vidrio – 96 x 80 in (2 o 3 paneles)", "en": "Sliding Glass Door – 96 x 80 in (2 or 3 panels)" },
+  "precio_min": 4800.0,
+  "precio_max": 6500.0,
+  "unidad": "EA",
+  "incluye": {
+    "es": ["Más común en patios", "Material aprox: $2,500 – $3,500"],
+    "en": ["Most common for patios", "Approx. material: $2,500 – $3,500"]
+  }
+},
+{
+  "tipo": { "es": "Puerta corrediza de vidrio – 108 x 80 in (3 paneles)", "en": "Sliding Glass Door – 108 x 80 in (3 panels)" },
+  "precio_min": 6000.0,
+  "precio_max": 8000.0,
+  "unidad": "EA",
+  "incluye": {
+    "es": ["Vista amplia", "Material aprox: $3,200 – $4,200"],
+    "en": ["Wide view", "Approx. material: $3,200 – $4,200"]
+  }
+},
+{
+  "tipo": { "es": "Puerta corrediza de vidrio – 120 x 80 in (3 paneles)", "en": "Sliding Glass Door – 120 x 80 in (3 panels)" },
+  "precio_min": 7000.0,
+  "precio_max": 9500.0,
+  "unidad": "EA",
+  "incluye": {
+    "es": ["High-end", "Material aprox: $3,800 – $5,000"],
+    "en": ["High-end", "Approx. material: $3,800 – $5,000"]
+  }
+},
+{
+  "tipo": { "es": "Puerta corrediza de vidrio – 96 x 96 in (2 paneles)", "en": "Sliding Glass Door – 96 x 96 in (2 panels)" },
+  "precio_min": 6500.0,
+  "precio_max": 9000.0,
+  "unidad": "EA",
+  "incluye": {
+    "es": ["Altura moderna", "Material aprox: $3,500 – $4,800"],
+    "en": ["Modern height", "Approx. material: $3,500 – $4,800"]
+  }
+},
+{
+  "tipo": { "es": "Puerta corrediza de vidrio – 120 x 96 in (3 paneles)", "en": "Sliding Glass Door – 120 x 96 in (3 panels)" },
+  "precio_min": 9000.0,
+  "precio_max": 14000.0,
+  "unidad": "EA",
+  "incluye": {
+    "es": ["Luxury / Coastal", "Material aprox: $5,000 – $7,500"],
+    "en": ["Luxury / Coastal", "Approx. material: $5,000 – $7,500"]
+  }
+}
       ]
     },
     {
