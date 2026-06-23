@@ -1028,29 +1028,82 @@
         "en": "Framing (Wood or Metal Structures)"
       },
       "categorias": [
-        {
-          "tipo": {
-            "es": "General",
-            "en": "General"
-          },
-          "precio_min": 60,
-          "precio_max": 85,
-          "unidad": "ft²",
-          "incluye": {
-            "es": [
-              "Materiales premium",
-              "Anclajes",
-              "Inspecciones",
-              "Refuerzo estructural"
-            ],
-            "en": [
-              "Premium materials",
-              "Anchors",
-              "Inspections",
-              "Structural reinforcement"
-            ]
-          }
-        }
+       {
+  "tipo": {
+    "es": "Paredes simples/rectas (interior)",
+    "en": "Simple/Straight Walls (Interior)"
+  },
+  "precio_min": 15,
+  "precio_max": 25,
+  "unidad": "LF",
+  "incluye": {
+    "es": [
+      "Materiales",
+      "Instalación"
+    ],
+    "en": [
+      "Materials",
+      "Installation"
+    ]
+  }
+},
+{
+  "tipo": {
+    "es": "Paredes con aberturas (puertas/ventanas)",
+    "en": "Walls with Openings (Doors/Windows)"
+  },
+  "precio_min": 20,
+  "precio_max": 35,
+  "unidad": "LF",
+  "incluye": {
+    "es": [
+      "Materiales",
+      "Instalación"
+    ],
+    "en": [
+      "Materials",
+      "Installation"
+    ]
+  }
+},
+{
+  "tipo": {
+    "es": "Paredes de carga",
+    "en": "Load-Bearing Walls"
+  },
+  "precio_min": 25,
+  "precio_max": 42,
+  "unidad": "LF",
+  "incluye": {
+    "es": [
+      "Materiales",
+      "Instalación"
+    ],
+    "en": [
+      "Materials",
+      "Installation"
+    ]
+  }
+},
+{
+  "tipo": {
+    "es": "Paredes complejas/curvas",
+    "en": "Complex/Curved Walls"
+  },
+  "precio_min": 35,
+  "precio_max": 60,
+  "unidad": "LF",
+  "incluye": {
+    "es": [
+      "Materiales",
+      "Instalación"
+    ],
+    "en": [
+      "Materials",
+      "Installation"
+    ]
+  }
+}
       ]
     },
     {
