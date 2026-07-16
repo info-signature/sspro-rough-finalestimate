@@ -11,22 +11,30 @@ import React, { useEffect, useState } from 'react';
 function App() {
   // Loaded data from our JSON file
   const [data, setData] = useState(null);
-  // Current language ('es' or 'en')
+  if (data) {
+  console.log("DATA:", data);
+  console.log("AREAS:", data.areas); 
+  } // Current language ('es' or 'en')
   const [language, setLanguage] = useState('es');
   // Index of the selected area in the data. null when none selected.
   const [selectedArea, setSelectedArea] = useState(null);
   // Index of the selected category within the selected area. null when none selected.
   const [selectedCategory, setSelectedCategory] = useState(null);
+  const isHomeRemodeling =
+  data &&
+  selectedArea !== null &&
+  data.areas[selectedArea]?.nombre?.en === "Home Remodeling";
   // The measurement entered by the user
   const [measurement, setMeasurement] = useState('');
   // Unit chosen by the user from the unit dropdown
   const [unit, setUnit] = useState('ft²');
+  const [remodelLevel, setRemodelLevel] = useState('basic');
   // Computed result object; null when no result yet
   const [result, setResult] = useState(null);
   // Optional custom pricing and discount inputs
   const [customMinPrice, setCustomMinPrice] = useState('');
   const [customMaxPrice, setCustomMaxPrice] = useState('');
-  const [discountPercent, setDiscountPercent] = useState('');
+  const [pricingType, setPricingType] = useState("retail");
 
   // When the user selects a new area or category, prepopulate the
   // custom minimum and maximum prices with the defaults from the JSON.
@@ -50,20 +58,30 @@ function App() {
       }
       // If this category defines multiple unit price ranges, choose the one matching the current unit
       if (catObj.unidades) {
-        // Find an entry that matches the currently selected unit, defaulting to the first entry
-        const unitEntry = catObj.unidades.find((u) => u.nombre === unit) || catObj.unidades[0];
-        if (unitEntry) {
-          setCustomMinPrice(unitEntry.precio_min);
-          setCustomMaxPrice(unitEntry.precio_max);
-        }
-      } else {
-        // Otherwise, use the top-level price values
-        setCustomMinPrice(catObj.precio_min);
-        setCustomMaxPrice(catObj.precio_max);
-      }
+  // Find an entry that matches the currently selected unit, defaulting to the first entry
+  const unitEntry = catObj.unidades.find((u) => u.nombre === unit) || catObj.unidades[0];
+
+  if (unitEntry) {
+    setCustomMinPrice(unitEntry.precio_min);
+    setCustomMaxPrice(unitEntry.precio_max);
+  }
+
+} else if (catObj.niveles) {
+
+  const nivel = catObj.niveles[remodelLevel];
+
+  setCustomMinPrice(nivel.precio_min);
+  setCustomMaxPrice(nivel.precio_max);
+
+} else {
+
+  setCustomMinPrice(catObj.precio_min);
+  setCustomMaxPrice(catObj.precio_max);
+
+}
     }
     // We intentionally depend on unit here so that changing the unit updates the custom price values
-  }, [selectedArea, selectedCategory, data, unit]);
+  }, [selectedArea, selectedCategory, data, unit, remodelLevel]);
 
   // Fetch the JSON data on mount
   useEffect(() => {
@@ -94,18 +112,34 @@ function App() {
     // Determine the price range to use: either the custom input or the default from JSON.
     // For categories that define multiple unit price ranges, fetch the matching unit entry.
     let defaultMin;
-    let defaultMax;
-    let priceUnit;
-    if (catObj.unidades) {
-      const unitEntry = catObj.unidades.find((u) => u.nombre === unit) || catObj.unidades[0];
-      defaultMin = unitEntry.precio_min;
-      defaultMax = unitEntry.precio_max;
-      priceUnit = unitEntry.nombre;
-    } else {
-      defaultMin = catObj.precio_min;
-      defaultMax = catObj.precio_max;
-      priceUnit = catObj.unidad;
-    }
+let defaultMax;
+let priceUnit;
+
+if (catObj.niveles) {
+
+  const nivel = catObj.niveles[remodelLevel];
+
+  defaultMin = nivel.precio_min;
+  defaultMax = nivel.precio_max;
+  priceUnit = catObj.unidad;
+
+} else if (catObj.unidades) {
+
+  const unitEntry =
+    catObj.unidades.find((u) => u.nombre === unit) ||
+    catObj.unidades[0];
+
+  defaultMin = unitEntry.precio_min;
+  defaultMax = unitEntry.precio_max;
+  priceUnit = unitEntry.nombre;
+
+} else {
+
+  defaultMin = catObj.precio_min;
+  defaultMax = catObj.precio_max;
+  priceUnit = catObj.unidad;
+
+}
     const minPrice = customMinPrice !== '' ? parseFloat(customMinPrice) : defaultMin;
     const maxPrice = customMaxPrice !== '' ? parseFloat(customMaxPrice) : defaultMax;
     // Apply minimum measurement if configured
@@ -113,11 +147,28 @@ function App() {
     const effectiveMeasurement = minimumMeasurement && measureNum < minimumMeasurement ? minimumMeasurement : measureNum;
     const totalMin = minPrice * effectiveMeasurement;
     const totalMax = maxPrice * effectiveMeasurement;
-    // Apply discount if provided
-    const discount = discountPercent !== '' ? parseFloat(discountPercent) / 100 : 0;
+    // Aplicar descuento según el tipo de precio
+let discount = 0;
 
-    let discountedMin = totalMin * (1 - discount);
-    let discountedMax = totalMax * (1 - discount);
+switch (pricingType) {
+  case "gc30":
+    discount = 0.30;
+    break;
+
+  case "gc35":
+    discount = 0.35;
+    break;
+
+  case "gc40":
+    discount = 0.40;
+    break;
+
+  default:
+    discount = 0;
+}
+
+let discountedMin = totalMin * (1 - discount);
+let discountedMax = totalMax * (1 - discount);
 
     // Apply minimum charge if configured for the category (e.g., CMU work)
     const minimumCharge = catObj.minimo?.cargo_minimo;
@@ -126,11 +177,39 @@ function App() {
       discountedMin = Math.max(discountedMin, discountedMinimumCharge);
       discountedMax = Math.max(discountedMax, discountedMinimumCharge);
     }
+if (isHomeRemodeling) {
 
+  const totalMin = discountedMin;
+  const totalMax = discountedMax;
+
+  setResult({
+    areaName: areaObj.nombre[language],
+    categoryName: catObj.tipo[language],
+    pricingType,
+    remodelLevel: catObj.niveles ? remodelLevel : null,
+    includes: catObj.incluye ? catObj.incluye[language] : [],
+    excludes: [],
+    minimumCharge: null,
+    minimumMeasurement: null,
+    discountedMinimumCharge: null,
+    priceMin: minPrice,
+    priceMax: maxPrice,
+    priceUnit: priceUnit,
+    measurementEntered: measureNum,
+    effectiveMeasurement: measureNum,
+    measurementUnit: unit,
+    totalMin: totalMin,
+    totalMax: totalMax,
+  });
+
+  return;
+}
     const excludes = catObj.excluye ? catObj.excluye[language] : null;
     setResult({
       areaName: areaObj.nombre[language],
       categoryName: catObj.tipo[language],
+      pricingType: isHomeRemodeling ? pricingType : null,
+      remodelLevel: catObj.niveles ? remodelLevel : null,
       includes: catObj.incluye[language],
       excludes: excludes,
       minimumCharge: minimumCharge || null,
@@ -144,7 +223,6 @@ function App() {
       measurementUnit: unit,
       totalMin: discountedMin,
       totalMax: discountedMax,
-      discountApplied: discountPercent !== '' ? parseFloat(discountPercent) : 0
     });
   };
 
@@ -159,7 +237,6 @@ function App() {
     setResult(null);
     setCustomMinPrice('');
     setCustomMaxPrice('');
-    setDiscountPercent('');
   };
 
     /**
@@ -175,6 +252,7 @@ function App() {
     setResult((prev) => {
       if (prev && selectedArea !== null && selectedCategory !== null) {
         const areaObj = data.areas[selectedArea];
+        console.log(selectedArea, areaObj.nombre.es);
         const catObj = areaObj.categorias[selectedCategory];
         return {
           ...prev,
@@ -326,7 +404,38 @@ function App() {
                   ))}
               </select>
             </div>
+{/* Remodel Level */}
+{selectedArea !== null &&
+ selectedCategory !== null &&
+ data?.areas[selectedArea].categorias[selectedCategory].niveles && (
 
+<div>
+  <label className="block mb-1 font-medium">
+    {language === "es"
+      ? "Nivel de remodelación"
+      : "Remodel Level"}
+  </label>
+
+  <select
+    value={remodelLevel}
+    onChange={(e) => setRemodelLevel(e.target.value)}
+    className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+  >
+    <option value="basic">
+      {language === "es" ? "Basic" : "Basic"}
+    </option>
+
+    <option value="standard">
+      {language === "es" ? "Standard" : "Standard"}
+    </option>
+
+    <option value="premium">
+      {language === "es" ? "Premium" : "Premium"}
+    </option>
+
+  </select>
+</div>
+)}
             {/* Unit dropdown */}
             <div>
               <label className="block mb-1 font-medium" htmlFor="unit">
@@ -400,22 +509,42 @@ function App() {
             </div>
 
             {/* Discount percentage (dropdown with predefined values) */}
-            <div>
-              <label className="block mb-1 font-medium" htmlFor="discount">
-                {t.discount}
-              </label>
-              <select
-                id="discount"
-                value={discountPercent}
-                onChange={(e) => setDiscountPercent(e.target.value)}
-                className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
-              >
-                <option value="">0%</option>
-                <option value="5">5%</option>
-                <option value="10">10%</option>
-                <option value="15">15%</option>
-              </select>
-            </div>
+            {isHomeRemodeling && (
+<div>
+  <label className="block mb-1 font-medium" htmlFor="pricingType">
+    Tipo de Precio
+  </label>
+
+  <select
+    id="pricingType"
+    value={pricingType}
+    onChange={(e) => setPricingType(e.target.value)}
+    className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+  >
+    <option value="retail">Retail</option>
+    <option value="gc30">GC (-30%)</option>
+    <option value="gc35">GC (-35%)</option>
+    <option value="gc40">GC (-40%)</option>
+  </select>
+
+  <div className="mt-2 text-sm text-gray-600">
+
+    {pricingType === "retail" &&
+      "Precio estándar para clientes finales."}
+
+    {pricingType === "gc30" &&
+      "SSPRO suministra materiales rough. El General Contractor coordina el proyecto."}
+
+    {pricingType === "gc35" &&
+      "El General Contractor suministra los materiales de acabado (pisos, tile, gabinetes y puertas)."}
+
+    {pricingType === "gc40" &&
+      "Solo para volumen garantizado (2 o más proyectos firmados con el mismo General Contractor)."}
+
+  </div>
+
+</div>
+)}
 
             {/* Submit button */}
             <div className="pt-4">
@@ -435,6 +564,15 @@ function App() {
             <h2 className="text-xl font-semibold text-primary mb-4">
               {result.areaName} — {result.categoryName}
             </h2>
+            {result.remodelLevel && (
+  <p className="mb-4 text-sm text-gray-600">
+    <strong>
+      {language === "es" ? "Nivel:" : "Remodel Level:"}
+    </strong>{" "}
+    {result.remodelLevel.charAt(0).toUpperCase() +
+      result.remodelLevel.slice(1)}
+  </p>
+)}
             <div className="mb-4">
               <h3 className="font-semibold mb-1">{t.includes}</h3>
               <ul className="list-disc list-inside space-y-1">
@@ -506,17 +644,21 @@ function App() {
                       : `Minimum measurement applied: ${result.effectiveMeasurement} ${formatUnit(result.measurementUnit)}`}
                   </p>
                 )}
+               </div>
+              {result.pricingType && (
+  <div className="md:col-span-2">
+    <p className="text-sm font-medium text-gray-500">
+      Tipo de Precio
+    </p>
 
-              </div>
-              {/* Show discount applied if any */}
-              {result.discountApplied > 0 && (
-                <div className="md:col-span-2">
-                  <p className="text-sm font-medium text-gray-500">
-                    {t.discountApplied}
-                  </p>
-                  <p className="text-lg font-semibold">{result.discountApplied}%</p>
-                </div>
-              )}
+    <p className="text-lg font-semibold">
+      {result.pricingType === "retail" && "Retail"}
+      {result.pricingType === "gc30" && "GC (-30%)"}
+      {result.pricingType === "gc35" && "GC (-35%)"}
+      {result.pricingType === "gc40" && "GC (-40%)"}
+    </p>
+  </div>
+)}
             </div>
             <div className="mb-4">
               <p className="text-sm font-medium text-gray-500">
@@ -530,13 +672,52 @@ function App() {
             <p className="text-xs italic mb-6 text-gray-500">
               {t.note}
             </p>
+            {result.areaName === "Home Remodeling" && (
+            <div className="mt-6 p-4 rounded-md bg-yellow-50 border border-yellow-300">
+  <h3 className="font-semibold mb-2">
+    {language === "es" ? "Notas para el vendedor" : "Seller Notes"}
+  </h3>
+
+  <ul className="list-disc list-inside text-sm space-y-1">
+    <li>
+      {language === "es"
+        ? "Casa anterior a 1980: considerar +10% a +15%."
+        : "House built before 1980: consider +10% to +15%."}
+    </li>
+
+    <li>
+      {language === "es"
+        ? "Casa habitada durante la obra: considerar +10%."
+        : "Occupied house: consider +10%."}
+    </li>
+
+    <li>
+      {language === "es"
+        ? "Acceso difícil / HOA / Condominio: considerar +5% a +10%."
+        : "Difficult access / HOA / Condo: consider +5% to +10%."}
+    </li>
+
+    <li>
+      {language === "es"
+        ? "Casa vacía y acceso completo: considerar -5% a -10%."
+        : "Vacant house with full access: consider -5% to -10%."}
+    </li>
+
+    <li>
+      {language === "es"
+        ? "No incluye estructura, ampliaciones, exterior ni permisos."
+        : "Does not include structural work, additions, exterior work or permits."}
+    </li>
+  </ul>
+</div>
+)}
             <button
               onClick={handleNewEstimate}
               className="w-full py-3 rounded-md bg-secondary text-text font-semibold hover:bg-secondary/90 focus:outline-none"
             >
               {t.newEstimate}
             </button>
-          </div>
+                   </div>
         )}
       </div>
     </div>

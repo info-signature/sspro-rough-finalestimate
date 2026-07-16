@@ -1191,6 +1191,176 @@
         }
       ]
     },
+{
+  "nombre": {
+    "es": "Home Remodeling",
+    "en": "Home Remodeling"
+  },
+ "categorias": [
+  {
+  "tipo": {
+    "es": "Refresh Cosmetic",
+    "en": "Refresh Cosmetic"
+  },
+  "incluye": {
+  "es": [
+    "Pintura interior completa",
+    "Pisos nuevos (LVP)",
+    "Baseboards",
+    "Herrajes",
+    "Luminarias",
+    "Sin tocar cocina ni baños"
+  ],
+  "en": [
+    "Complete interior painting",
+    "New LVP flooring",
+    "Baseboards",
+    "Hardware",
+    "Light fixtures",
+    "No kitchen or bathroom remodeling"
+  ]
+},
+
+  "niveles": {
+    "basic": {
+      "precio_min": 20,
+      "precio_max": 35
+    },
+    "standard": {
+      "precio_min": 30,
+      "precio_max": 50
+    },
+    "premium": {
+      "precio_min": 45,
+      "precio_max": 70
+    }
+  },
+
+  "unidad": "ft²"
+},
+  {
+  "tipo": {
+    "es": "Partial Remodeling",
+    "en": "Partial Remodeling"
+  },
+  "incluye": {
+  "es": [
+    "Todo el Refresh Cosmetic",
+    "Remodelación de cocina o baño (no ambos)",
+    "Puertas interiores",
+    "Sin mover paredes"
+  ],
+  "en": [
+    "Everything in Refresh Cosmetic",
+    "Kitchen OR bathroom remodeling (not both)",
+    "Interior doors",
+    "No wall relocation"
+  ]
+},
+  "niveles": {
+    "basic": {
+      "precio_min": 40,
+      "precio_max": 60
+    },
+    "standard": {
+  "precio_min": 55,
+  "precio_max": 85
+},
+"premium": {
+  "precio_min": 80,
+  "precio_max": 120
+}
+  },
+  "unidad": "ft²"
+},
+  {
+  "tipo": {
+    "es": "Full Remodeling",
+    "en": "Full Remodeling"
+  },
+  "incluye": {
+  "es": [
+    "Interior completo",
+    "Cocina",
+    "Todos los baños",
+    "Pisos",
+    "Pintura",
+    "Puertas y trim",
+    "Drywall donde se requiera",
+    "Actualizaciones menores de plomería y electricidad",
+    "Layout existente"
+  ],
+  "en": [
+    "Complete interior",
+    "Kitchen",
+    "All bathrooms",
+    "Flooring",
+    "Painting",
+    "Doors and trim",
+    "Drywall where needed",
+    "Minor plumbing and electrical updates",
+    "Existing layout"
+  ]
+},
+  "niveles": {
+    "basic": {
+      "precio_min": 70,
+      "precio_max": 100
+    },
+    "standard": {
+  "precio_min": 95,
+  "precio_max": 140
+},
+"premium": {
+  "precio_min": 130,
+  "precio_max": 190
+}
+  },
+  "unidad": "ft²"
+},
+  {
+  "tipo": {
+    "es": "Gut Renovation (Down to Studs)",
+    "en": "Gut Renovation (Down to Studs)"
+  },
+  "incluye": {
+  "es": [
+    "Demolición hasta estructura",
+    "Nuevo layout",
+    "Framing",
+    "Insulación",
+    "Drywall completo",
+    "Nuevo MEP (por subcontratistas)",
+    "Acabados completos"
+  ],
+  "en": [
+    "Demolition to studs",
+    "New layout",
+    "Framing",
+    "Insulation",
+    "Complete drywall",
+    "New MEP (by subcontractors)",
+    "Complete finishes"
+  ]
+},
+  "niveles": {
+    "basic": {
+      "precio_min": 110,
+      "precio_max": 150
+    },
+    "standard": {
+      "precio_min": 140,
+      "precio_max": 200
+    },
+    "premium": {
+      "precio_min": 190,
+      "precio_max": 280
+    }
+  },
+  "unidad": "ft²"
+}
+]
+},
     {
       "nombre": {
         "es": "Permisos – Tabla Resumen",
