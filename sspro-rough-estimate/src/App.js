@@ -24,6 +24,10 @@ function App() {
   data &&
   selectedArea !== null &&
   data.areas[selectedArea]?.nombre?.en === "Home Remodeling";
+  const isFlooring =
+  data &&
+  selectedArea !== null &&
+  data.areas[selectedArea]?.nombre?.en === "Flooring";
   // The measurement entered by the user
   const [measurement, setMeasurement] = useState('');
   // Unit chosen by the user from the unit dropdown
@@ -35,6 +39,8 @@ function App() {
   const [customMinPrice, setCustomMinPrice] = useState('');
   const [customMaxPrice, setCustomMaxPrice] = useState('');
   const [pricingType, setPricingType] = useState("retail");
+  const [floorPricing, setFloorPricing] = useState("retail");
+  const [floorQuality, setFloorQuality] = useState("base");
 
   // When the user selects a new area or category, prepopulate the
   // custom minimum and maximum prices with the defaults from the JSON.
@@ -66,6 +72,36 @@ function App() {
     setCustomMaxPrice(unitEntry.precio_max);
   }
 
+} else if (isFlooring) {
+
+  if (catObj.modo === "simple") {
+
+    const priceData =
+      floorPricing === "gc"
+        ? catObj.precios.gc
+        : catObj.precios.retail;
+
+    setCustomMinPrice(priceData.precio_min);
+    setCustomMaxPrice(priceData.precio_max);
+
+  } else if (catObj.modo === "quality") {
+
+    const qualityData = catObj.niveles[floorQuality];
+
+    if (qualityData) {
+
+      const priceData =
+        floorPricing === "gc"
+          ? qualityData.gc
+          : qualityData.retail;
+
+      setCustomMinPrice(priceData.precio_min);
+      setCustomMaxPrice(priceData.precio_max);
+
+    }
+
+  }
+
 } else if (catObj.niveles) {
 
   const nivel = catObj.niveles[remodelLevel];
@@ -81,7 +117,15 @@ function App() {
 }
     }
     // We intentionally depend on unit here so that changing the unit updates the custom price values
-  }, [selectedArea, selectedCategory, data, unit, remodelLevel]);
+  }, [
+  selectedArea,
+  selectedCategory,
+  data,
+  unit,
+  remodelLevel,
+  floorPricing,
+  floorQuality
+]);
 
   // Fetch the JSON data on mount
   useEffect(() => {
@@ -115,12 +159,25 @@ function App() {
 let defaultMax;
 let priceUnit;
 
-if (catObj.niveles) {
+if (isHomeRemodeling && catObj.niveles) {
 
   const nivel = catObj.niveles[remodelLevel];
 
   defaultMin = nivel.precio_min;
   defaultMax = nivel.precio_max;
+  priceUnit = catObj.unidad;
+
+} else if (isFlooring && catObj.niveles) {
+
+  const nivel = catObj.niveles[floorQuality];
+
+  const precio =
+    floorPricing === "gc"
+      ? nivel.gc
+      : nivel.retail;
+
+  defaultMin = precio.precio_min;
+  defaultMax = precio.precio_max;
   priceUnit = catObj.unidad;
 
 } else if (catObj.unidades) {
@@ -188,6 +245,10 @@ if (isHomeRemodeling) {
     pricingType,
     remodelLevel: catObj.niveles ? remodelLevel : null,
     includes: catObj.incluye ? catObj.incluye[language] : [],
+
+description: catObj.descripcion ? catObj.descripcion[language] : [],
+
+notes: catObj.notas ? catObj.notas[language] : [],
     excludes: [],
     minimumCharge: null,
     minimumMeasurement: null,
@@ -204,13 +265,17 @@ if (isHomeRemodeling) {
 
   return;
 }
-    const excludes = catObj.excluye ? catObj.excluye[language] : null;
+    const excludes = catObj.excluye ? catObj.excluye[language] : [];
     setResult({
       areaName: areaObj.nombre[language],
       categoryName: catObj.tipo[language],
+      floorQuality: isFlooring ? floorQuality : null,
+      floorPricing: isFlooring ? floorPricing : null,
       pricingType: isHomeRemodeling ? pricingType : null,
       remodelLevel: catObj.niveles ? remodelLevel : null,
-      includes: catObj.incluye[language],
+      includes: catObj.incluye ? catObj.incluye[language] : [],
+      description: catObj.descripcion ? catObj.descripcion[language] : [],
+      notes: catObj.notas ? catObj.notas[language] : [],
       excludes: excludes,
       minimumCharge: minimumCharge || null,
       minimumMeasurement: minimumMeasurement || null,
@@ -404,37 +469,98 @@ if (isHomeRemodeling) {
                   ))}
               </select>
             </div>
-{/* Remodel Level */}
-{selectedArea !== null &&
+{/* Home Remodeling Level */}
+
+{isHomeRemodeling &&
+ selectedArea !== null &&
  selectedCategory !== null &&
  data?.areas[selectedArea].categorias[selectedCategory].niveles && (
 
 <div>
-  <label className="block mb-1 font-medium">
-    {language === "es"
-      ? "Nivel de remodelación"
-      : "Remodel Level"}
-  </label>
 
-  <select
-    value={remodelLevel}
-    onChange={(e) => setRemodelLevel(e.target.value)}
-    className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
-  >
-    <option value="basic">
-      {language === "es" ? "Basic" : "Basic"}
-    </option>
+<label className="block mb-1 font-medium">
+  {language === "es"
+    ? "Nivel de remodelación"
+    : "Remodel Level"}
+</label>
 
-    <option value="standard">
-      {language === "es" ? "Standard" : "Standard"}
-    </option>
+<select
+  value={remodelLevel}
+  onChange={(e)=>setRemodelLevel(e.target.value)}
+  className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+>
 
-    <option value="premium">
-      {language === "es" ? "Premium" : "Premium"}
-    </option>
+<option value="basic">Basic</option>
+<option value="standard">Standard</option>
+<option value="premium">Premium</option>
 
-  </select>
+</select>
+
 </div>
+
+)}
+
+{/* Flooring Quality */}
+
+{isFlooring &&
+ selectedArea !== null &&
+ selectedCategory !== null &&
+ data?.areas[selectedArea].categorias[selectedCategory].modo === "quality" && (
+
+<div>
+
+<label className="block mb-1 font-medium">
+  {language === "es"
+    ? "Calidad"
+    : "Quality"}
+</label>
+
+<select
+  value={floorQuality}
+  onChange={(e)=>setFloorQuality(e.target.value)}
+  className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+>
+
+<option value="base">Base</option>
+<option value="standard">Standard</option>
+<option value="premium">Premium</option>
+
+</select>
+
+</div>
+
+
+)}
+{isFlooring &&
+ selectedArea !== null &&
+ selectedCategory !== null &&(
+
+<div>
+
+<label className="block mb-1 font-medium">
+  {language === "es" ? "Tipo de Precio" : "Price Type"}
+</label>
+
+<select
+  value={floorPricing}
+  onChange={(e) => setFloorPricing(e.target.value)}
+  className="w-full p-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary"
+>
+
+<option value="retail">
+Retail
+</option>
+
+<option value="gc">
+GC
+
+
+</option>
+
+</select>
+
+</div>
+
 )}
             {/* Unit dropdown */}
             <div>
@@ -564,7 +690,7 @@ if (isHomeRemodeling) {
             <h2 className="text-xl font-semibold text-primary mb-4">
               {result.areaName} — {result.categoryName}
             </h2>
-            {result.remodelLevel && (
+            {isHomeRemodeling && result.remodelLevel && (
   <p className="mb-4 text-sm text-gray-600">
     <strong>
       {language === "es" ? "Nivel:" : "Remodel Level:"}
@@ -573,15 +699,49 @@ if (isHomeRemodeling) {
       result.remodelLevel.slice(1)}
   </p>
 )}
-            <div className="mb-4">
-              <h3 className="font-semibold mb-1">{t.includes}</h3>
-              <ul className="list-disc list-inside space-y-1">
-                {result.includes.map((item, idx) => (
-                  <li key={idx}>{item}</li>
-                ))}
-              </ul>
-            </div>
+{result.floorQuality && (
+  <p className="mb-4 text-sm text-gray-600">
+    <strong>
+      {language === "es" ? "Calidad:" : "Quality:"}
+    </strong>{" "}
+    {result.floorQuality.charAt(0).toUpperCase() +
+      result.floorQuality.slice(1)}
+  </p>
+)}
 
+{result.floorPricing && (
+  <p className="mb-4 text-sm text-gray-600">
+    <strong>
+      {language === "es" ? "Tipo de Precio:" : "Price Type:"}
+    </strong>{" "}
+    {result.floorPricing.toUpperCase()}
+  </p>
+)}
+            <div className="mb-4">
+             <h3 className="font-semibold mb-1">
+  {isFlooring
+    ? (language === "es" ? "Descripción" : "Description")
+    : t.includes}
+</h3>        
+              <ul className="list-disc list-inside space-y-1">
+  {(isFlooring ? result.description : result.includes)?.map((item, idx) => (
+    <li key={idx}>{item}</li>
+  ))}
+</ul>
+            </div>
+             {isFlooring && result.notes && result.notes.length > 0 && (
+  <div className="mb-4">
+    <h3 className="font-semibold mb-1">
+      {language === "es" ? "Notas" : "Notes"}
+    </h3>
+
+    <ul className="list-disc list-inside space-y-1">
+      {result.notes.map((item, idx) => (
+        <li key={idx}>{item}</li>
+      ))}
+    </ul>
+  </div>
+)}
             {/* Excludes section (optional) */}
             {result.excludes && result.excludes.length > 0 && (
               <div className="mb-4">

@@ -590,93 +590,229 @@
         }
       ]
     },
+   {
+  "nombre": {
+    "es": "Pisos",
+    "en": "Flooring"
+  },
+  "flooring": true,
+  "categorias": [
     {
-      "nombre": {
-        "es": "Pisos",
-        "en": "Flooring"
-      },
-      "categorias": [
-        {
-          "tipo": {
-            "es": "Básico",
-            "en": "Basic"
-          },
-          "precio_min": 10,
-          "precio_max": 12,
-          "unidad": "ft²",
-          "incluye": {
-            "es": [
-              "Demolición simple de piso existente (vinilo/cerámica básica)",
-              "Instalación de cerámica estándar o vinilo de lujo (LVP)",
-              "Pegamento o mortero básico",
-              "Limpieza final",
-              "Acabado económico y funcional"
-            ],
-            "en": [
-              "Simple demolition of existing floor (basic vinyl/ceramic)",
-              "Installation of standard ceramic or luxury vinyl (LVP)",
-              "Basic adhesive or mortar",
-              "Final cleaning",
-              "Economical and functional finish"
-            ]
-          }
-        },
-        {
-          "tipo": {
-            "es": "Estándar",
-            "en": "Standard"
-          },
-          "precio_min": 13,
-          "precio_max": 16,
-          "unidad": "ft²",
-          "incluye": {
-            "es": [
-              "Todo lo del básico",
-              "Instalación de porcelanato o cerámica premium",
-              "Cortes diagonales y patrones sencillos",
-              "Nivelación ligera de la superficie",
-              "Pegamento de mayor calidad (mapei)",
-              "Busca un acabado más estético y durable con materiales de buena calidad"
-            ],
-            "en": [
-              "Everything in basic",
-              "Installation of porcelain or premium ceramic",
-              "Diagonal cuts and simple patterns",
-              "Light surface leveling",
-              "Higher‑quality adhesive (e.g., Mapei)",
-              "A more aesthetic and durable finish with good quality materials"
-            ]
-          }
-        },
-        {
-          "tipo": {
-            "es": "Premium",
-            "en": "Premium"
-          },
-          "precio_min": 17,
-          "precio_max": 22,
-          "unidad": "ft²",
-          "incluye": {
-            "es": [
-              "Todo lo del estándar",
-              "Instalación de porcelanato de gran formato, mármol o piedra natural",
-              "Pegamentos y morteros premium de alto rendimiento",
-              "Instalación en patrones especiales (espiga, mosaicos, diseños personalizados)",
-              "Piso radiante o instalación de sistemas de calefacción",
-              "Buscan un piso lujoso, personalizado y con acabado de alto nivel"
-            ],
-            "en": [
-              "Everything in standard",
-              "Installation of large‑format porcelain, marble or natural stone",
-              "Premium high‑performance adhesives and mortars",
-              "Installation in special patterns (herringbone, mosaics, custom designs)",
-              "Radiant floor or heating systems installation",
-              "Looking for a luxurious, personalised floor with a high‑level finish"
-            ]
-          }
-        }
-      ]
+  "tipo": {
+    "es": "Laminate (Floating/Click)",
+    "en": "Laminate (Floating/Click)"
+  },
+
+  "modo": "simple",
+
+  "unidad": "ft²",
+
+  "precios": {
+    "retail": {
+      "precio_min": 4.23,
+      "precio_max": 4.23
     },
+
+    "gc": {
+      "precio_min": 2.75,
+      "precio_max": 2.75
+    }
+  },
+
+  "descripcion": {
+    "es": [
+      "El precio incluye mano de obra y materiales de instalación.",
+      "No incluye el material final del piso."
+    ],
+    "en": [
+      "Price includes labor and installation materials.",
+      "Does not include flooring material."
+    ]
+  }
+},
+    {
+  "tipo": {
+    "es": "Hardwood Glue Down",
+    "en": "Hardwood Glue Down"
+  },
+
+  "modo": "simple",
+
+  "unidad": "ft²",
+
+  "precios": {
+    "retail": {
+      "precio_min": 8.46,
+      "precio_max": 8.46
+    },
+
+    "gc": {
+      "precio_min": 5.50,
+      "precio_max": 5.50
+    }
+  },
+
+  "descripcion": {
+    "es": [
+      "El precio incluye mano de obra y materiales de instalación.",
+      "No incluye el material final del piso."
+    ],
+    "en": [
+      "Price includes labor and installation materials.",
+      "Does not include flooring material."
+    ]
+  }
+},
+    {
+  "tipo": {
+    "es": "LVP Click/Floating",
+    "en": "LVP Click/Floating"
+  },
+  "modo": "simple",
+  "unidad": "ft²",
+  "precios": {
+    "retail": {
+      "precio_min": 5.00,
+      "precio_max": 5.00
+    },
+    "gc": {
+      "precio_min": 3.25,
+      "precio_max": 3.25
+    }
+  },
+  "descripcion": {
+    "es": [
+      "El precio incluye mano de obra y materiales de instalación.",
+      "No incluye el material final del piso."
+    ],
+    "en": [
+      "Price includes labor and installation materials.",
+      "Does not include flooring material."
+    ]
+  }
+},
+    {
+  "tipo": {
+    "es": "Tile (Ceramic/Porcelain)",
+    "en": "Tile (Ceramic/Porcelain)"
+  },
+  "modo": "simple",
+  "unidad": "ft²",
+  "precios": {
+    "retail": {
+      "precio_min": 7.69,
+      "precio_max": 7.69
+    },
+    "gc": {
+      "precio_min": 5.00,
+      "precio_max": 5.00
+    }
+  },
+  "descripcion": {
+    "es": [
+      "El precio incluye mano de obra y materiales de instalación.",
+      "No incluye el material final del piso."
+    ],
+    "en": [
+      "Price includes labor and installation materials.",
+      "Does not include flooring material."
+    ]
+  }
+},
+    {
+  "tipo": {
+    "es": "Marble",
+    "en": "Marble"
+  },
+  "modo": "quality",
+  "unidad": "ft²",
+  "niveles": {
+    "base": {
+      "retail": {"precio_min": 19.50, "precio_max": 19.50},
+      "gc": {"precio_min": 12.00, "precio_max": 12.00}
+    },
+    "standard": {
+      "retail": {"precio_min": 27.50, "precio_max": 27.50},
+      "gc": {"precio_min": 17.25, "precio_max": 17.25}
+    },
+    "premium": {
+      "retail": {"precio_min": 38.25, "precio_max": 38.25},
+      "gc": {"precio_min": 24.00, "precio_max": 24.00}
+    }
+  },
+  "descripcion": {
+    "es": [
+      "El precio incluye mano de obra y materiales de instalación.",
+      "No incluye el material final del piso."
+    ],
+    "en": [
+      "Price includes labor and installation materials.",
+      "Does not include flooring material."
+    ]
+  },
+  "notas": {
+    "es": [
+      "Los precios son aproximados y pueden variar según las condiciones del proyecto.",
+      "No incluye retiro del piso existente.",
+      "No incluye preparación especial del subsuelo.",
+      "No incluye molduras, transiciones ni acabados especiales."
+    ],
+    "en": [
+      "Prices are approximate and may vary depending on project conditions.",
+      "Existing flooring removal is not included.",
+      "Special subfloor preparation is not included.",
+      "Does not include trims, transitions or specialty finishes."
+    ]
+  }
+},
+{
+  "tipo": {
+    "es": "Travertine",
+    "en": "Travertine"
+  },
+  "modo": "quality",
+  "unidad": "ft²",
+  "niveles": {
+    "base": {
+      "retail": {"precio_min": 16.50, "precio_max": 16.50},
+      "gc": {"precio_min": 10.25, "precio_max": 10.25}
+    },
+    "standard": {
+      "retail": {"precio_min": 22.50, "precio_max": 22.50},
+      "gc": {"precio_min": 14.25, "precio_max": 14.25}
+    },
+    "premium": {
+      "retail": {"precio_min": 30.00, "precio_max": 30.00},
+      "gc": {"precio_min": 19.00, "precio_max": 19.00}
+    }
+  },
+  "descripcion": {
+    "es": [
+      "El precio incluye mano de obra y materiales de instalación.",
+      "No incluye el material final del piso."
+    ],
+    "en": [
+      "Price includes labor and installation materials.",
+      "Does not include flooring material."
+    ]
+  },
+  "notas": {
+  "es": [
+    "Los precios son aproximados y pueden variar según las condiciones del proyecto.",
+    "No incluye retiro del piso existente.",
+    "No incluye preparación especial del subsuelo.",
+    "No incluye molduras, transiciones ni acabados especiales."
+  ],
+  "en": [
+    "Prices are approximate and may vary depending on project conditions.",
+    "Existing flooring removal is not included.",
+    "Special subfloor preparation is not included.",
+    "Does not include trims, transitions or specialty finishes."
+  ]
+}
+}
+]
+},
     {
       "nombre": {
         "es": "Adiciones",
